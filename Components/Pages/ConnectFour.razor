@@ -1,0 +1,79 @@
+@page "/connectfour"
+@rendermode InteractiveServer
+
+<h3>Connect Four</h3>
+
+<p><strong>Current Player:</strong> @(currentPlayer == 1 ? "Red" : "Yellow")</p>
+
+<div style="display:grid; grid-template-columns: repeat(7, 60px); gap:5px;">
+    @for (int row = 0; row < 6; row++)
+    {
+        @for (int col = 0; col < 7; col++)
+        {
+            int currentCol = col;
+
+            <div @onclick="() => DropPiece(currentCol)"
+                 style="width:60px;height:60px;border:1px solid black;
+                        background-color:@(GetColor(board[row, col]));
+                        cursor:pointer;">
+            </div>
+        }
+    }
+</div>
+
+<h4>Move History</h4>
+<ul>
+    @foreach (var move in moveHistory)
+    {
+        <li>@move</li>
+    }
+</ul>
+
+<button @onclick="ResetGame">Reset Game</button>
+
+@code {
+    int[,] board = new int[6, 7];
+    int currentPlayer = 1;
+
+    List<string> moveHistory = new();
+
+    void DropPiece(int col)
+    {
+        // Safety check
+        if (col < 0 || col >= 7) return;
+
+        for (int row = 5; row >= 0; row--)
+        {
+            if (board[row, col] == 0)
+            {
+                board[row, col] = currentPlayer;
+
+                moveHistory.Add($"Player {(currentPlayer == 1 ? "Red" : "Yellow")} → Column {col + 1}");
+
+                // Switch player
+                currentPlayer = currentPlayer == 1 ? 2 : 1;
+
+                StateHasChanged(); // 🔥 FIX: forces UI to update
+
+                break;
+            }
+        }
+    }
+
+    string GetColor(int value)
+    {
+        return value switch
+        {
+            1 => "#ff0000",   // Red
+            2 => "#ffff00",   // Yellow
+            _ => "#ffffff"    // White
+        };
+    }
+
+    void ResetGame()
+    {
+        board = new int[6, 7];
+        moveHistory.Clear();
+        currentPlayer = 1;
+    }
+}

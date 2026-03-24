@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\victor\\Desktop\\VictorMovies\\PizzaApp\\ConnectFourApp\\ConnectFourApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ConnectFourApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ConnectFourApp.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\victor\\Desktop\\VictorMovies\\PizzaApp\\ConnectFourApp\\ConnectFourApp\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\victor\\Desktop\\VictorMovies\\PizzaApp\\ConnectFourApp\\ConnectFourApp\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victor\\Desktop\\VictorMovies\\PizzaApp\\ConnectFourApp\\ConnectFourApp\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victor\\Desktop\\VictorMovies\\PizzaApp\\ConnectFourApp\\ConnectFourApp\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ConnectFourApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ConnectFourApp.props",
+      "PackagePath": "build\\ConnectFourApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ConnectFourApp.props",
+      "PackagePath": "buildMultiTargeting\\ConnectFourApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ConnectFourApp.props",
+      "PackagePath": "buildTransitive\\ConnectFourApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
